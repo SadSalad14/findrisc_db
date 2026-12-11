@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // Endereço do servidor (Render). Se o serviço mudar de endereço, basta trocar aqui.
-const URL_BASE = 'https://findrisc-db.onrender.com';
+const URL_BASE = 'https://SEU-SERVICO.onrender.com'; // substitua pelo endereço do seu servidor no Render
 const CHAVE_SESSAO = 'sessao';
 
 let sessao = null; // { token, usuario }
